@@ -1,11 +1,7 @@
-# BlackSwanDev command-line tools for Homebrew
+# Moved
 
-Command-line tools by [BlackSwanDev](https://blackswandev.com), for macOS and Linux.
+`pdrclone` is now installed from [`amirhp-com/homebrew-tap`](https://github.com/amirhp-com/homebrew-tap):
 
 ```sh
-brew install blackswandevcom/cli/pdrclone
+brew install amirhp-com/tap/pdrclone
 ```
-
-| Formula | Installs |
-|---|---|
-| `pdrclone` | `pdrclone` and `pdrcloned`, the sync service and CLI of [rClone](https://pigment.dev/products/rclone/). Run the service with `brew services start blackswandevcom/cli/pdrclone`. |
