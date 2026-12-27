@@ -1,11 +1,11 @@
-# Pigment Dev command-line tools for Homebrew
+# BlackSwanDev command-line tools for Homebrew
 
-Command-line tools by [Pigment Dev](https://pigment.dev), for macOS and Linux.
+Command-line tools by [BlackSwanDev](https://blackswandev.com), for macOS and Linux.
 
 ```sh
-brew install pigment-dev/cli/pdrclone
+brew install blackswandevcom/cli/pdrclone
 ```
 
 | Formula | Installs |
 |---|---|
-| `pdrclone` | `pdrclone` and `pdrcloned`, the sync service and CLI of [rClone](https://pigment.dev/products/rclone/). Run the service with `brew services start pigment-dev/cli/pdrclone`. |
+| `pdrclone` | `pdrclone` and `pdrcloned`, the sync service and CLI of [rClone](https://pigment.dev/products/rclone/). Run the service with `brew services start blackswandevcom/cli/pdrclone`. |
